@@ -2,3 +2,4 @@
   * [Menus in Android](https://developer.android.com/guide/topics/ui/menus.html)
   * [Splash Screen](https://android.jlelse.eu/launch-screen-in-android-the-right-way-aca7e8c31f52)
   * [Polyline and Styling](https://developers.google.com/maps/documentation/android-api/polygon-tutorial)
+  * [Possible distance algorithm for two points](https://stackoverflow.com/questions/14394366/find-distance-between-two-points-on-map-using-google-map-api-v2)
